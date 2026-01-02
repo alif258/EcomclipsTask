@@ -1,0 +1,131 @@
+/* ================= Base Section ================= */
+.lastBg {
+  background: #121921;
+  padding-top: clamp(80px, 12vw, 146px);
+}
+
+
+
+
+.amazon-advertising-pricing {
+  position: relative;
+  max-width: 1499px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ================= Text Wrapper ================= */
+
+.amazon-advertising-pricing-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 10;
+  padding: 0 clamp(16px, 6vw, 120px);
+  text-align: left;
+}
+
+/* ================= Header ================= */
+
+.amazon-advertising-pricing-header h1 {
+  font-size: clamp(22px, 4.5vw, 75px);
+  color: #00fffc;
+  margin: 0;
+}
+
+.amazon-advertising-pricing-header p {
+  font-size: clamp(13px, 3vw, 37px);
+  color: #fff;
+  margin: 0 0 clamp(16px, 5vw, 93px) 0;
+  max-width: 900px;
+}
+
+/* ================= Content ================= */
+
+.amazon-advertising-pricing-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.amazon-advertising-pricing-content h2 {
+  color: #00fffc;
+  font-size: clamp(16px, 3vw, 43px);
+  margin: 0;
+}
+
+.amazon-advertising-pricing-content h1 {
+  color: #fff;
+  font-size: clamp(24px, 5.5vw, 76px);
+  margin: 0;
+}
+
+.amazon-advertising-pricing-content p {
+  color: #fff;
+  font-size: clamp(12px, 2.5vw, 24px);
+  margin: 0;
+  max-width: 550px;
+}
+
+/* ================= Button ================= */
+
+.amazon-advertising-pricing-content button {
+  color: #000;
+  font-family: Poppins, sans-serif;
+  font-size: clamp(13px, 2.5vw, 18px);
+  font-weight: 600;
+  background-color: #ffdc00;
+  border-radius: 10px;
+  border: none;
+  padding: 8px 18px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* ================= Image ================= */
+
+.amazon-advertising-pricing img {
+  width: 100%;
+  height: clamp(280px, 55vw, 655px);
+  display: block;
+}
+
+/* ================= Mobile Fix ================= */
+
+@media (max-width: 768px) {
+
+  /* image cut off fix */
+  .amazon-advertising-pricing img {
+    background: #121921;
+  }
+
+  /* smaller text on mobile */
+  .amazon-advertising-pricing-header h1 {
+    font-size: 22px;
+  }
+
+  .amazon-advertising-pricing-header p {
+    font-size: 13px;
+  }
+
+  .amazon-advertising-pricing-content h2 {
+    font-size: 15px;
+  }
+
+  .amazon-advertising-pricing-content h1 {
+    font-size: 24px;
+  }
+
+  .amazon-advertising-pricing-content p {
+    font-size: 12px;
+  }
+
+  .amazon-advertising-pricing-content button {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+}
