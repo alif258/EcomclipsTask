@@ -55,21 +55,18 @@
   transform: translateY(100px);
 }
 
-/* First card visible by default */
 .sticky-card:first-child {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
 }
 
-/* Card becomes visible when scrolled into view */
 .sticky-card.visible {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
 }
 
-/* Different Colors for Each Card */
 .sticky-card:nth-child(1) {
   top: 100px;
   background: url(../photos/listing_opt_bg_desktop.png) no-repeat center / cover;
@@ -140,7 +137,6 @@
   line-height: 1.4;
 }
 
-/* Hide mobile-only line breaks on desktop */
 .mobile-only-br {
   display: none;
 }
@@ -245,7 +241,6 @@
     display: none;
   }
 
-  /* Change to mobile background */
   .sticky-card:nth-child(1),
   .sticky-card:nth-child(2),
   .sticky-card:nth-child(3),
@@ -569,7 +564,3 @@
   }
 }
 
-/* Dark mode optimization (if needed) */
-@media (prefers-color-scheme: dark) {
-  /* Already dark themed, but can add refinements if needed */
-}

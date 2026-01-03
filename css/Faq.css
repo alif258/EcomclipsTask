@@ -1,8 +1,4 @@
-/* ============================================
-   ACCORDION/FAQ - RESPONSIVE STYLES
-   ============================================ */
 
-/* Base Styles - Desktop First */
 .footbg {
   background: #121921;
     padding-top: 146px;
@@ -34,7 +30,6 @@
   border-bottom: 4px solid #0f3940;
 }
 
-/* Remove border from previous accordion when next one is active */
 .accordion-header.previous-active {
   border-bottom: none !important;
 }

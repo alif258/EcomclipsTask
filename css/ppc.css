@@ -1,8 +1,4 @@
-/* ============================================
-   RESPONSIVE PPC STYLES - MOBILE FIRST
-   ============================================ */
 
-/* Base Styles - Mobile (0-479px) */
 .wrapperPPC {
   margin-top: 40px;
   position: relative;
@@ -120,7 +116,6 @@
   border-radius: 8px;
 }
 
-/* Fade overlays - Show on all devices */
 .fade-top,
 .fade-bottom {
   display: block;
@@ -371,7 +366,6 @@
     border-radius: 12px;
   }
 
-  /* Fade overlays for scrollable content on desktop */
   .fade-top,
   .fade-bottom {
     width: calc(100% - 24px);

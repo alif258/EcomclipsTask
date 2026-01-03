@@ -33,7 +33,6 @@
 
 .amazon-ppc-card h1 {
   color: white;
-  font-family: "Recoleta", serif;
   font-size: 48px;
   font-weight: 400;
   padding: 40px 40px 0 0;
@@ -74,7 +73,7 @@
 
 .amazon-ppc-card-stat p {
   font-size: 14px;
-  font-family: "inter";
+  font-family: "Inter", sans-serif;
   margin: 0;
   color: #adb6c1;
 }
@@ -137,7 +136,7 @@
 
 .amazon-ppc-card-ratings p {
   font-size: 12px;
-  font-family: "inter";
+  font-family: "Inter", sans-serif;
   color: #fff;
   opacity: 0.9;
   margin: 0;

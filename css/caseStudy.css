@@ -83,7 +83,6 @@
   flex-shrink: 0;
 }
 
-/* Gradient Border Effect - Top Left */
 .case-study-container::before {
   content: "";
   position: absolute;
@@ -163,7 +162,6 @@
   margin: 10px 0;
 }
 
-/* Growth Percentage Grid */
 .growth-percentage {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

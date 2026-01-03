@@ -32,7 +32,6 @@
   position: relative;
 }
 
-/* Mobile photos - hidden by default */
 .mobilePhoto {
   display: none;
   width: 100%;
@@ -179,12 +178,10 @@
     flex-direction: column;
   }
 
-  /* Hide desktop images on tablet */
   .feature-visual {
     display: none;
   }
 
-  /* Show mobile photos only in active steps on tablet */
   .timeline-step.active .mobilePhoto {
     display: block;
   }
@@ -237,12 +234,10 @@
 
   }
 
-  /* Hide desktop images on mobile */
   .feature-visual {
     display: none;
   }
 
-  /* Show mobile photos only in active steps on mobile */
   .timeline-step.active .mobilePhoto {
     display: block;
   }

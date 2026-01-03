@@ -1,4 +1,3 @@
-/* ================= Base Section ================= */
 .lastBg {
   background: #121921;
   padding-top: clamp(80px, 12vw, 146px);
@@ -94,16 +93,13 @@
   display: block;
 }
 
-/* ================= Mobile Fix ================= */
 
 @media (max-width: 768px) {
 
-  /* image cut off fix */
   .amazon-advertising-pricing img {
     background: #121921;
   }
 
-  /* smaller text on mobile */
   .amazon-advertising-pricing-header h1 {
     font-size: 22px;
   }

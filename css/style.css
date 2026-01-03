@@ -17,6 +17,22 @@ body {
 
 .mainContainer {
   max-width: 1440px;
-  width: 90%;
-  margin: auto;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .mainContainer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .mainContainer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
 }
