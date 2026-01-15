@@ -1,488 +1,158 @@
-
+/* --- Base Styles --- */
 .wrapperPPC {
-  margin-top: 40px;
+  margin-top: 150px;
   position: relative;
-  padding: 0 20px;
   width: 100%;
   box-sizing: border-box;
 }
-
 .wrapperPPC .header {
-  text-align: center;
+  text-align: start;
   margin-bottom: 30px;
 }
 
+
+
 .wrapperPPC .header h1 {
-  font-weight: 300;
-  color: #082c6b;
-  font-size: clamp(24px, 5vw, 32px);
-  margin-bottom: 12px;
-  line-height: 1.2;
+    font-family: "Recoleta", serif;
+    font-weight: 300;
+    color: #082c6b;
+    font-size: clamp(36px, 5vw, 50px);
+    margin-bottom: 10px;
+}
+.wrapperPPC .header p {
+    font-family: "Recoleta";
+    font-weight: 200;
+    font-size: 24px;
+    color: #131921;
+    opacity: 0.8;
+    margin-bottom: 55px;
 }
 
-.wrapperPPC .header p {
-  font-weight: 200;
-  font-size: clamp(14px, 3vw, 18px);
-  color: #131921;
-  opacity: 0.8;
-  max-width: 90%;
-  margin: 0 auto;
-}
+
 
 .main-wrapper {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin: 0 auto;
-  max-width: 100%;
   width: 100%;
+  margin: 0;
 }
 
-.content-column {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  order: 2;
-  max-height: 400px;
-  overflow-y: auto;
-  padding-right: 12px;
-}
-
-.forFade {
-  position: relative;
-  width: 100%;
-}
-
-.content-column::-webkit-scrollbar {
-  display: none;
-}
-
-.content-column {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-.content-block {
-  margin-top: 20px;
-  margin-bottom: 30px;
-  min-height: auto;
-  padding: 0 4px;
-}
-
-.content-block h2 {
-  font-size: clamp(20px, 4vw, 26px);
-  font-weight: 400;
-  color: #082c6b;
-  margin-bottom: 12px;
-  line-height: 1.3;
-}
-
-.content-block p {
-  font-size: clamp(14px, 3vw, 16px);
-  font-family: "inter", sans-serif;
-  margin-top: 10px;
-  max-width: 100%;
-  line-height: 1.6;
-  color: #131921;
-}
-
-.image-column {
-  width: 100%;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 24px;
-  order: 1;
-}
-
-.sticky-image-container {
-  width: 100%;
-  max-width: 100%;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.sticky-image-container img {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  transition: opacity 0.4s ease-in-out;
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  border-radius: 8px;
-}
-
-.fade-top,
-.fade-bottom {
-  display: block;
-  position: absolute;
-  left: 0;
-  width: 100%;
-  height: 80px;
-  pointer-events: none;
-  z-index: 10;
-  transition: opacity 0.3s ease;
-}
-
-.fade-top {
-  top: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(255, 255, 255, 1) 0%,
-    rgba(255, 255, 255, 0.9) 30%,
-    rgba(255, 255, 255, 0) 100%
-  );
-}
-
-.fade-bottom {
-  bottom: 0;
-  background: linear-gradient(
-    to top,
-    rgba(255, 255, 255, 1) 0%,
-    rgba(255, 255, 255, 0.9) 30%,
-    rgba(255, 255, 255, 0) 100%
-  );
-}
-
-/* Small Mobile - 360px and up */
-@media screen and (min-width: 360px) {
-  .wrapperPPC {
-    padding: 0 24px;
-  }
-
-  .content-block {
-    padding: 0 8px;
-  }
-}
-
-/* Tablet - 480px and up */
-@media screen and (min-width: 480px) {
-  .wrapperPPC {
-    margin-top: 60px;
-    padding: 0 32px;
-  }
-
-  .wrapperPPC .header {
-    margin-bottom: 40px;
-  }
-
-  .wrapperPPC .header h1 {
-    font-size: clamp(32px, 5vw, 40px);
-  }
-
-  .wrapperPPC .header p {
-    font-size: clamp(16px, 3vw, 20px);
-  }
-
-  .main-wrapper {
-    gap: 32px;
-  }
-
-  .content-column {
-    max-height: 450px;
-    padding-right: 16px;
-  }
-
-  .content-block {
-    margin-top: 24px;
-    margin-bottom: 40px;
-    padding: 0 12px;
-  }
-
-  .content-block h2 {
-    font-size: clamp(24px, 4vw, 28px);
-    margin-bottom: 14px;
-  }
-
-  .content-block p {
-    font-size: clamp(15px, 2.5vw, 17px);
-    line-height: 1.65;
-  }
-
-  .sticky-image-container img {
-    max-width: 480px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .fade-top,
-  .fade-bottom {
-    height: 100px;
-  }
-}
-
-/* Tablet Landscape - 768px and up */
-@media screen and (min-width: 768px) {
-  .wrapperPPC {
-    margin-top: 80px;
-    padding: 0 48px;
-  }
-
-  .wrapperPPC .header {
-    margin-bottom: 50px;
-  }
-
-  .wrapperPPC .header h1 {
-    font-size: clamp(38px, 5vw, 46px);
-  }
-
-  .wrapperPPC .header p {
-    font-size: clamp(18px, 2.5vw, 22px);
-    max-width: 80%;
-  }
-
-  .main-wrapper {
-    gap: 40px;
-  }
-
-  .content-column {
-    max-height: 500px;
-    padding-right: 20px;
-  }
-
-  .content-block {
-    margin-top: 32px;
-    margin-bottom: 50px;
-    padding: 0 16px;
-  }
-
-  .content-block h2 {
-    font-size: clamp(26px, 3.5vw, 30px);
-  }
-
-  .content-block p {
-    font-size: clamp(16px, 2vw, 18px);
-    line-height: 1.7;
-  }
-
-  .sticky-image-container img {
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .fade-top,
-  .fade-bottom {
-    height: 120px;
-  }
-}
-
-/* Desktop - 1024px and up */
+/* --- Large Device (min-width: 1024px) --- */
 @media screen and (min-width: 1024px) {
-  .wrapperPPC {
-    margin-top: 100px;
-    padding: 0 60px;
-  }
-
-  .wrapperPPC .header {
-    margin-bottom: 60px;
-  }
-
-  .wrapperPPC .header h1 {
-    font-size: clamp(44px, 4vw, 52px);
-  }
-
-  .wrapperPPC .header p {
-    font-size: clamp(20px, 2vw, 24px);
-    max-width: 70%;
-  }
-
   .main-wrapper {
     flex-direction: row;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 60px;
-    min-height: 600px;
     max-width: 1400px;
+    margin: 0px auto;
   }
-
   .forFade {
-    flex: 1 1 50%;
+    flex: 0 0 467px;
     position: relative;
-  }
+  } 
 
   .content-column {
-    max-height: 600px;
+    height: 500px; 
+    width: 467px;
     overflow-y: auto;
-    padding-right: 24px;
-    order: 1;
+    padding-right: 10px;
+    scrollbar-width: none;
+  }
+  .content-column::-webkit-scrollbar {
+    display: none;
   }
 
   .content-block {
-    margin-top: 40px;
-    min-height: 120px;
     margin-bottom: 80px;
-    padding: 0;
+    padding-top: 20px;
+    min-height: 250px; 
   }
-
-  .content-block:first-child {
-    margin-top: 0;
-  }
-
-  .content-block:last-child {
-    margin-bottom: 40px;
-  }
-
   .content-block h2 {
-    font-size: clamp(28px, 2.5vw, 32px);
+    font-size: 32px;
+    color: #082c6b;
     margin-bottom: 16px;
   }
-
   .content-block p {
-    font-size: clamp(16px, 1.5vw, 19px);
-    max-width: 600px;
+    font-size: 18px;
     line-height: 1.75;
+    color: #131921;
+    width: 100%;
   }
 
+  .mobile-only-box img {
+    display: none;
+  } 
   .image-column {
-    flex: 1 1 50%;
-    max-height: 600px;
+    flex: 1;
     position: sticky;
-    top: 100px;
+    top: 50px;
+    height: 500px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    margin-bottom: 0;
-    order: 2;
+    justify-content: end;
   }
-
-  .sticky-image-container {
-    max-width: 100%;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
   .sticky-image-container img {
     width: 100%;
     max-width: 650px;
-    margin-left: auto;
-    margin-right: auto;
     border-radius: 12px;
-  }
-
-  .fade-top,
-  .fade-bottom {
-    width: calc(100% - 24px);
-    height: 120px;
-  }
-}
-
-/* Large Desktop - 1280px and up */
-@media screen and (min-width: 1280px) {
-  .wrapperPPC {
-    padding: 0;
-  }
-
-  .wrapperPPC .header h1 {
-    font-size: clamp(48px, 4vw, 56px);
-  }
-
-  .wrapperPPC .header p {
-    font-size: clamp(22px, 2vw, 26px);
-  }
-
-  .main-wrapper {
-    gap: 80px;
-    max-width: 1600px;
-  }
-
-  .content-block {
-    margin-bottom: 100px;
-  }
-
-  .content-block h2 {
-    font-size: clamp(30px, 2.5vw, 34px);
-  }
-
-  .content-block p {
-    font-size: clamp(17px, 1.5vw, 20px);
-    max-width: 650px;
-  }
-
-  .sticky-image-container img {
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .fade-top,
-  .fade-bottom {
-    height: 150px;
-  }
-}
-
-/* Extra Large Desktop - 1600px and up */
-@media screen and (min-width: 1600px) {
-  .wrapperPPC {
-    padding: 0;
-  }
-
-  .main-wrapper {
-    max-width: 1800px;
-  }
-
-  .content-block p {
-    max-width: 700px;
-  }
-
-  .sticky-image-container img {
-    max-width: 750px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .fade-top,
-  .fade-bottom {
-    height: 180px;
-  }
-}
-
-/* Ultra Wide - 1920px and up */
-@media screen and (min-width: 1920px) {
-  .main-wrapper {
-    max-width: 2000px;
-  }
-
-  .sticky-image-container img {
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-/* Accessibility & Performance Improvements */
-@media (prefers-reduced-motion: reduce) {
-  .sticky-image-container img,
-  .fade-top,
-  .fade-bottom {
-    transition: none;
-  }
-}
-
-/* Print Styles */
-@media print {
-  .wrapperPPC {
-    margin-top: 0;
-    padding: 0;
-  }
-
-  .main-wrapper {
-    flex-direction: column;
+    transition: opacity 0.4s ease-in-out;
   }
 
   .fade-top,
   .fade-bottom {
     display: block;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    z-index: 10;
+    pointer-events: none;
   }
+  .fade-top {
+    top: 0;
+    background: linear-gradient(to bottom, white, transparent);
+  }
+  .fade-bottom {
+    bottom: 0;
+    background: linear-gradient(to top, white, transparent);
+  }
+}
 
-  .image-column {
-    position: relative;
-    page-break-inside: avoid;
+/* --- Small Device (max-width: 1023px) --- */
+@media screen and (max-width: 1023px) {
+  .image-column,
+  .fade-top,
+  .fade-bottom {
+    display: none;
+  }
+  .content-column {
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+  }
+  .content-block h2 {
+    cursor: pointer;
+    padding: 15px 0;
+    font-size: 22px;
+    color: #082c6b;
+    margin: 0;
+  }
+  .mobile-only-box {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s ease;
+  }
+  .content-block.active .mobile-only-box {
+    max-height: 1000px;
+    opacity: 1;
+    padding-bottom: 20px;
+  }
+  .mobile-only-box img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
   }
 }

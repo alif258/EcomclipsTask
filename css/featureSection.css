@@ -23,6 +23,7 @@
   background: #121921;
   padding: clamp(80px, 15vw, 285px) 0 0 0;
   position: relative;
+  
 }
 
 /* Sticky Cards Container */
@@ -536,7 +537,6 @@
 
 /* ==================== ACCESSIBILITY & PERFORMANCE ==================== */
 
-/* Reduce motion for users who prefer it */
 @media (prefers-reduced-motion: reduce) {
   .sticky-card {
     transition: opacity 0.2s ease;
@@ -551,7 +551,6 @@
   }
 }
 
-/* High contrast mode support */
 @media (prefers-contrast: high) {
   .sticky-card {
     border: 2px solid white;
